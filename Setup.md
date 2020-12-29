@@ -7,12 +7,15 @@ If you need help customizing the bot you can add a moderator role by using `<pre
 You can check, which role is able to configure the bot by using `<prefix>modRole` (9).
 
 #### Volume
+You can change the volume at which the joinsounds are being played by using `<prefix>setModRole VOLUME` (18). The volume must be between 0 and 100, the default value is at 20%.
 
 #### Whitelist
 
 #### Prefix
+You can change the prefix of the bot by using `<prefix>setPrefix PREFIX`. PREFIX must be a character and cannot be longer than that.
 
 #### Alias
+You can change the alias of a command by using `<prefix>setAlias ID ALIAS`. The ID is the id of the command you want to rename. You can see the command IDs as the number next to the command @.help. The Alias is the new name of the command and has to be unique.
 
 ## Setup Locking
 
