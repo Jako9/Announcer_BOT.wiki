@@ -51,8 +51,11 @@ If not set, every reaction will only give the role of **that** specific reaction
 
 To see the reaction role, you can type `reactionRole` (12).
 
-To change the reaction role, type `setReactionRole @role` (29).
+To change the reaction role, type `setReactionRole @role` (19).
 
 #### Add Reaction
 
-You can add reactions to the message **after** you have set up the [reaction channel](https://github.com/Jako9/Announcer_BOT/wiki/Setup#setup-channel).
+You can add reactions to the message **after** you have set up the [reaction channel](https://github.com/Jako9/Announcer_BOT/wiki/Setup#setup-channel). You **have** to add the reactions via the bot and not by yourself!<br>
+The bot will react to the pinned message in the reaction channel and the setup is complete.
+
+You can react using `addReaction emoji` (23). The _emoji_ must be a custom emoji and not a default one. It must be added through _server settings => emoji => upload emoji_. You must give the emoji the exact name the role has, that should be given when reacting with that emoji.
