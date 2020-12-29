@@ -55,4 +55,4 @@ To change the reaction role, type `setReactionRole @role` (29).
 
 #### Add Reaction
 
-TEST
+You can add reactions to the message **after** you have set up the (reaction channel)[https://github.com/Jako9/Announcer_BOT/wiki/Setup#setup-channel].
