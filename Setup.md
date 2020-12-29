@@ -10,7 +10,7 @@ You can change the volume at which the joinsounds are being played by using `set
 #### Whitelist
 If there is no channel whitelisted, messages to the bot can be send in every textchannel. However, if there is at least one channel whitelisted. The bot will only work with messages which are send in a whitelisted channel.
 
-To see which channels are whitelisted, you can use `whitelist@role` (14).
+To see which channels are whitelisted, you can use `whitelist` (14).
 
 To whitelist a channel, type `whitelistAdd #channel` (21). #channel must be a channel mention.
 
