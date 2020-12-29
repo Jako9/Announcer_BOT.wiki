@@ -1,4 +1,4 @@
-## Setup Bot
+# Setup Bot
 
 #### Moderator Role
 If you need help customizing the bot you can add a moderator role by using `setModRole @role` (10). Everyone having this role is now able to use setup commands.<br>
@@ -24,7 +24,7 @@ You can change the prefix of the bot by using `setPrefix PREFIX` (16). _PREFIX_ 
 #### Alias
 You can change the alias of a command by using `setAlias ID ALIAS` (17). The _ID_ is the id of the command you want to rename. The ID for a command is the number next to it on `help` (8). The _ALIAS_ is the new name of the command and has to be unique. It can also be 40 characters long **at most**.
 
-## Setup Locking
+# Setup Locking
 
 #### Lockable
 
@@ -38,7 +38,7 @@ To ban a channel from being locked, type `lockableRemove` (27). For this to work
 
 To ban all channels on your server from being lockable, type `lockableClear` (29).
 
-## Setup Roles via Reaction
+# Setup Roles via Reaction
 
 #### Setup Channel
 
