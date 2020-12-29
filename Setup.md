@@ -1,7 +1,7 @@
 _This page is gonna explain how to setup and customize the bot for your server and needs._
 
 ## Setup Bot
-### .setModRole @role (10)
+### `.setModRole @role` (10)
 If you need help customizing the bot you can add a moderator Role. Everyone having this role is now able to use setup commands.
 
 If you have decided for one sound you can set your sound by using `<prefix>setJoinSound x`(1) in which x represents the id of the joinsound.
