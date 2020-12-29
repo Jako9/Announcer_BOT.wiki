@@ -22,7 +22,7 @@ To make the bot work with messages of every channel again, type `whitelistClear`
 You can change the prefix of the bot by using `setPrefix PREFIX` (16). PREFIX must be a character and cannot be longer than that.
 
 #### Alias
-You can change the alias of a command by using `setAlias ID ALIAS` (17). The ID is the id of the command you want to rename. The ID for a command is the number next to it on `help` (8). The Alias is the new name of the command and has to be unique.
+You can change the alias of a command by using `setAlias ID ALIAS` (17). The ID is the id of the command you want to rename. The ID for a command is the number next to it on `help` (8). The ALIAS is the new name of the command and has to be unique.
 
 ## Setup Locking
 
