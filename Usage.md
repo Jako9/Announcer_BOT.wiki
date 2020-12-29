@@ -26,4 +26,4 @@ To unlock a channel, type `<prefix>unlock`(4).
 Now all users can join your channel again
 
 ## Get a role by reaction
-To get role trough the bot, just react to the given message by clicking one of the predefined reactions.
+To get role through the bot, just react to the given message by clicking one of the predefined reactions.
