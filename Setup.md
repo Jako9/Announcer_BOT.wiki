@@ -10,12 +10,18 @@ You can check, which role is able to configure the bot by using `<prefix>modRole
 
 #### Whitelist
 
-## Setup Locking
-To lock a channel, type `<prefix>lock`(3).
-The channel you are currently in, will be locked so nonadmin users cant join.
+#### Prefix
 
-To unlock a channel, type `<prefix>unlock`(4).
-Now all users can join your channel again
+#### Alias
+
+## Setup Locking
+
+#### Lockable
 
 ## Setup Roles via Reaction
-To get role through the bot, just react to the given message by clicking one of the predefined reactions.
+
+#### Setup Channel
+
+#### Setup Role
+
+#### Add Reaction
