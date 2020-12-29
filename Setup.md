@@ -1,4 +1,4 @@
-## Setup Bot
+<center> ## Setup Bot </center>
 
 #### Moderator Role
 If you need help customizing the bot you can add a moderator role by using `setModRole @role` (10). Everyone having this role is now able to use setup commands.<br>
