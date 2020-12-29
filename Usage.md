@@ -17,4 +17,7 @@ If you want to give your joinsound a personal flavour so it plays your custom jo
 ## Lock channels
 To lock a channel, type `<prefix>lock`(3).
 
-To unlock a channel, type `<prefix>unlock`(3).
+To unlock a channel, type `<prefix>unlock`(4).
+
+## Get a role by reaction
+To get role trough the bot, just react to the given message by clicking one of the predefined reactions.
