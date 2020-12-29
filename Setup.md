@@ -57,7 +57,7 @@ To see, which channel is currently being reacted in, use `reactionChannel`(13).
 
 #### Setup Role
 
-You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After their first reaction, the user would have the default role and they would be able to see all default channels. <br>
+You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After their first reaction, the user would be having the default role and they would be able to see all default channels. <br>
 If not set, every reaction will only give the role of **that** specific reaction.
 
 To see the reaction role, you can type `reactionRole` (12).
