@@ -1,1 +1,1 @@
-[Setup](https://github.com/Jako9/Announcer_BOT/wiki/Home/Setup)
+[Setup](https://github.com/Jako9/Announcer_BOT/wiki/Setup)
