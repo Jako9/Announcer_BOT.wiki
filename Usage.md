@@ -13,5 +13,8 @@ To trigger the joinsound manually use the command `<prefix>join` (6).
 
 If you want the bot to leave just use the command `<prefix>leave` (7).
 ### Become a VIP
-If you want to give your joinsound a personal flavour so it plays your custom join sound, use `<prefix>becomeVIP`(5). To become 
+If you want to give your joinsound a personal flavour so it plays your custom join sound, use `<prefix>becomeVIP`(5). To become a VIP follow the instructions provided by the bot and support our developement.
 ## Lock channels
+To lock a channel, type `<prefix>lock`(3).
+
+To unlock a channel, type `<prefix>unlock`(3).
