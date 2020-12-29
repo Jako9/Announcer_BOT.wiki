@@ -8,7 +8,7 @@ You can check, which role is able to configure the bot by using `modRole` (9).
 You can change the volume at which the joinsounds are being played by using `setModRole VOLUME` (18). The _VOLUME_ must be between 0 and 100, the default value is at 20%.
 
 #### Whitelist
-If there is no channel whitelisted, messages to the bot can be send in every textchannel. However, if there is at least one channel whitelisted. The bot will only work with messages which are send in a whitelisted channel.
+If there is no channel whitelisted, messages to the bot can be send in every textchannel. However, if there is at least one channel whitelisted. The bot will only work with messages which are send in a whitelisted channel. By defualt no channel is whitelisted.
 
 To see which channels are whitelisted, you can use `whitelist` (14).
 
@@ -27,6 +27,16 @@ You can change the alias of a command by using `setAlias ID ALIAS` (17). The _ID
 ## Setup Locking
 
 #### Lockable
+
+All channels, that are lockable, can be locked by every user. When locked, channels cannot be joined by normal users, however they can still be joined by admins. By default no channel is lockable.
+
+To see which channels are lockable, you can use `lockable` (15).
+
+To allow a channel to be locked, type `lockableAdd` (22). For this to work, you must be in a voicechannel. The voicechannel you are in, will be lockable afterwards.
+
+To ban a channel from being locked, type `lockableRemove` (27). For this to work, you must be in a lockable voicechannel. The voicechannel you are in, will no longer be lockable afterwards.
+
+To ban all channels on your server from being lockable, type `lockableClear` (29).
 
 ## Setup Roles via Reaction
 
