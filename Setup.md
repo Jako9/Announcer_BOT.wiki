@@ -13,6 +13,7 @@ If there is no channel whitelisted, messages to the bot can be send in every tex
 To see which channels are whitelisted, you can use `<prefix>whitelist@role` (14).
 
 To whitelist a channel, type `<prefix>whitelistAdd #channel` (21). #channel must be a channel mention.
+
 To remove a whitelisted channel, type `<prefix>whitelistRemove #channel` (26). #channel must be a whitelisted channel mention.
 
 To make the bot work with messages of every channel again, type `<prefix>whitelistClear` (28).
