@@ -42,9 +42,9 @@ To ban all channels on your server from being lockable, type `lockableClear` (29
 
 #### Setup Channel
 
-The reaction channel is the channel, the reaction message is part of. The reaction message must be created **before** the reaction channel is set up.
+The reaction channel is the channel, the reaction message is part of. The reaction message is a simple **pinned** message, that must be created **before** the reaction channel is set up.
 
-It must be pinned and should be the only one in that channel to be pinned.
+It should be the only pinned message in that channel.
 
 It should always be part of the last 50 messages of that channel, otherwise the reaction will not work.
 
