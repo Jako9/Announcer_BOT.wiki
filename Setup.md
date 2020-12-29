@@ -42,6 +42,12 @@ To ban all channels on your server from being lockable, type `lockableClear` (29
 
 #### Setup Channel
 
+TEST
+
 #### Setup Role
 
+TEST
+
 #### Add Reaction
+
+TEST
