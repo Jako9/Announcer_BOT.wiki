@@ -1,0 +1,1 @@
+In case of further questions, bugs or suggestions, feel free to contact us via email (announcer.backend@gmail.com).
