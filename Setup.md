@@ -42,7 +42,18 @@ To ban all channels on your server from being lockable, type `lockableClear` (29
 
 #### Setup Channel
 
-TEST
+The reaction channel is the channel, the reaction message is part of. The reaction message must be created **before** the reaction channel is set up.
+
+It must be pinned and should be the only one in that channel to be pinned.
+
+It should always be part of the last 50 messages of that channel, otherwise the reaction will not work.
+
+Finally, you can set up the reaction channel using `setReactionChannel #channel`(20).<br>
+The reaction message should be added automatically, if you followed the steps until now.
+
+To remove the reaction channel and therefor disable roles via reaction, use `removeReactionChannel`(25).
+
+To see, which channel is currently being reacted in, use `reactionChannel`(13).
 
 #### Setup Role
 
