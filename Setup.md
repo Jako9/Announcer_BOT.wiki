@@ -1,8 +1,9 @@
 _This page is gonna explain how to setup and customize the bot for your server and needs._
 
 ## Setup Bot
-#### Moderator Role (10)
-If you need help customizing the bot you can add a moderator role by using `<prefix>setModRole @role`. Everyone having this role is now able to use setup commands.
+#### Moderator Role
+If you need help customizing the bot you can add a moderator role by using `<prefix>setModRole @role` (10). Everyone having this role is now able to use setup commands.
+You can check, which role is able to configure the bot by using `<prefix>modRole` (9).
 
 ## Setup Locking
 To lock a channel, type `<prefix>lock`(3).
