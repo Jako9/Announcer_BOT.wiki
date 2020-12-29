@@ -1,5 +1,3 @@
-_This page is gonna explain how to setup and customize the bot for your server and needs._
-
 ## Setup Bot
 
 #### Moderator Role
