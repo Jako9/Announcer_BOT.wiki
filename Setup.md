@@ -46,7 +46,7 @@ TEST
 
 #### Setup Role
 
-You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After the first reaction, the user would have the default role and be able to see all default channels.
+You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After the first reaction, the user would have the default role and they would be able to see all default channels.
 
 To see the reaction role, you can type `reactionRole` (12).
 
