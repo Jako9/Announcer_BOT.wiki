@@ -42,15 +42,6 @@ To ban all channels on your server from being lockable, type `lockableClear` (29
 
 #### Setup Channel
 
-#### Setup Role
-
-You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After the first reaction, the user would have the default role and they would be able to see all default channels. <br>
-If not set, every reaction will only give the role of **that** specific reaction.
-
-To see the reaction role, you can type `reactionRole` (12).
-
-To change the reaction role, type `setReactionRole @role` (19).
-
 The reaction channel is the channel, the reaction message is part of. The reaction message is a simple **pinned** message, that must be created **before** the reaction channel is set up.
 
 It should be the only pinned message in that channel.
@@ -63,6 +54,15 @@ The reaction message should be added automatically, if you followed the steps un
 To remove the reaction channel and therefor disable roles via reaction, use `removeReactionChannel`(25).
 
 To see, which channel is currently being reacted in, use `reactionChannel`(13).
+
+#### Setup Role
+
+You **can** specify a role, which is given with **every** reaction of a user. This could be used as a way to force people to read and react to the reaction message before interacting with the server. After the first reaction, the user would have the default role and they would be able to see all default channels. <br>
+If not set, every reaction will only give the role of **that** specific reaction.
+
+To see the reaction role, you can type `reactionRole` (12).
+
+To change the reaction role, type `setReactionRole @role` (19).
 
 #### Add Reaction
 
