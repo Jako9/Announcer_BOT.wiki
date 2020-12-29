@@ -1,1 +1,1 @@
-Welcome to the Announcer_BOT wiki!
+Setup()[https://github.com/Jako9/Announcer_BOT/wiki/Home/Setup]
