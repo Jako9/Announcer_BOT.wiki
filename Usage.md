@@ -1,4 +1,4 @@
-## Join Sounds
+# Join Sounds
 ### Set a joinsound
 If yout want to set a joinsound, you can listen to the available joinsounds with the command `listen x`(0) _x_ represents the id of the joinsound and is a number between 0 and 9.
 
@@ -19,12 +19,12 @@ If you want the bot to leave just use the command `leave` (7).
 ### Become a VIP
 If you want to give your joinsound a personal flavour so it plays your custom join sound, use `becomeVIP`(5). You can also write this directly to the bot. To become a VIP follow the instructions provided by the bot and support our developement.
 
-## Lock channels
+# Lock channels
 To lock a channel, type `lock`(3).
 The channel you are currently in, will be locked so nonadmin users can't join.
 
 To unlock a channel, type `unlock`(4).
 Now all users can join your channel again
 
-## Get a role by reaction
+# Get a role by reaction
 To get role through the bot, just react to the given message by clicking one of the predefined reactions.
