@@ -20,8 +20,10 @@ If you want the bot to leave just use the command `leave` (7).
 If you want to give your joinsound a personal flavour so it plays your custom join sound, use `becomeVIP`(5). You can also write this directly to the bot. To become a VIP follow the instructions provided by the bot and support our developement.
 
 # Lock channels
-To lock a channel, type `lock`(3).
-The channel you are currently in, will be locked so nonadmin users can't join.
+To lock a channel, type `lock`(3).<br>
+The channel you are currently in, will be locked (presuming it is lockable) so nonadmin users can't join.
+
+To see, which channels are lockable, type `lockable` (15).
 
 To unlock a channel, type `unlock`(4).
 Now all users can join your channel again
