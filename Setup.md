@@ -51,6 +51,9 @@ It should always be part of the last 50 messages of that channel, otherwise the 
 Finally, you can set up the reaction channel using `setReactionChannel #channel`(20).<br>
 The reaction message should be added automatically, if you followed the steps until now.
 
+**IMPORTANT**<br>
+The role of the bot _(announcer)_ must be **above** all roles that should be given by the bot. If it is below these roles, the bot does not have the permission to distribute those roles and can therefore not function properly
+
 To remove the reaction channel and therefore disable roles via reaction, use `removeReactionChannel`(25).
 
 To see, which channel is currently being reacted in, use `reactionChannel`(13).
