@@ -51,6 +51,8 @@ It should always be part of the last 50 messages of that channel, otherwise the 
 Finally, you can set up the reaction channel using `setReactionChannel #channel`(20).<br>
 The reaction message should be added automatically, if you followed the steps until now.
 
+If you have pinned the message but the bot says otherwise, just try again. If it still doesn't work, try unpinning and pinning the message.
+
 **IMPORTANT**<br>
 The role of the bot _(announcer)_ must be **above** all roles that should be given via reaction. If it is below these roles, the bot does not have the permission to distribute those roles and can therefore not function properly
 
