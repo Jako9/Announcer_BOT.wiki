@@ -8,7 +8,7 @@ You can check, which role is able to configure the bot by using `modRole` (9).
 You can change the volume at which the joinsounds are being played by using `setVolume VOLUME` (18). The _VOLUME_ must be between 0 and 100, the default value is at 20%.
 
 #### Whitelist
-If there is no channel whitelisted, messages to the bot can be send in every textchannel. However, if there is at least one channel whitelisted. The bot will only work with messages which are send in a whitelisted channel. By defualt no channel is whitelisted.
+If there is no channel whitelisted, messages to the bot can be send in every textchannel. However, if there is at least one channel whitelisted the bot will only work with messages which are send in a whitelisted channel. By defualt no channel is whitelisted.
 
 To see which channels are whitelisted, you can use `whitelist` (14).
 
